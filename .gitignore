@@ -1,0 +1,6 @@
+myvenv1/
+venv/
+__pycache__/
+*.pyc
+.env
+*.key
