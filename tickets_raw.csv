@@ -1,0 +1,47 @@
+text,category
+Invoice shows double charge for this month subscription,billing
+Need a GST tax invoice copy for last payment,BILLING
+My credit card payment failed during auto renewal,Billing
+Refund for cancelled annual plan has not arrived,billing 
+Upgrade plan pricing and prorated billing charges,Billing
+Unexpected fee added to my monthly statement,BILLING
+How to download past payment receipts and invoices,billing
+Charged twice on my debit card for invoice 402,Billing
+Update billing address and tax identification number,billing
+Subscription renewal payment declined by bank,Billing
+Requesting partial refund for unused subscription days,BILLING
+Clarification needed on extra usage charges on bill,billing
+Change payment method from card to bank transfer,Billing
+Invoice amount does not match quoted plan price,billing
+Application crashes immediately when exporting PDF reports,technical
+API returning 500 internal server error on POST requests,TECHNICAL
+Dashboard charts are not loading on Chrome browser,Technical
+Database connection timeout error during peak hours,technical 
+Mobile app freezes on the loading screen after update,Technical
+Webhook notifications are delayed by several hours,TECHNICAL
+File upload fails with network error for large CSVs,technical
+System latency is very high when filtering large tables,Technical
+SSL certificate error when accessing custom domain,technical
+Search bar returns blank page instead of results,Technical
+Integration sync with Slack is broken since yesterday,TECHNICAL
+Bug in dark mode UI hides table column headers,technical
+Forgot my password and reset link is expired,account
+Locked out of my account after multiple login attempts,ACCOUNT
+How to enable two factor authentication for my profile,Account
+Change primary email address linked to my user profile,account 
+Need to add a new team member with admin permissions,Account
+Deactivate old employee user account immediately,ACCOUNT
+Cannot update profile picture or display name,account
+Single sign on SSO login redirects to error page,Account
+Verification code SMS not arriving on registered phone,account
+Transfer account ownership to another team manager,Account
+Role permissions not updating for workspace members,ACCOUNT
+Request to permanently delete my personal user account,account
+,billing
+Application crashes immediately when exporting PDF reports,technical
+Forgot my password and reset link is expired,account
+My credit card payment failed during auto renewal,Billing
+API returning 500 internal server error on POST requests,TECHNICAL
+,Billing
+Server error 502 bad gateway,
+,

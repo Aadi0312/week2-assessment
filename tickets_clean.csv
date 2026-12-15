@@ -1,0 +1,39 @@
+text,category
+Invoice shows double charge for this month subscription,Billing
+Need a GST tax invoice copy for last payment,Billing
+My credit card payment failed during auto renewal,Billing
+Refund for cancelled annual plan has not arrived,Billing
+Upgrade plan pricing and prorated billing charges,Billing
+Unexpected fee added to my monthly statement,Billing
+How to download past payment receipts and invoices,Billing
+Charged twice on my debit card for invoice 402,Billing
+Update billing address and tax identification number,Billing
+Subscription renewal payment declined by bank,Billing
+Requesting partial refund for unused subscription days,Billing
+Clarification needed on extra usage charges on bill,Billing
+Change payment method from card to bank transfer,Billing
+Invoice amount does not match quoted plan price,Billing
+Application crashes immediately when exporting PDF reports,Technical
+API returning 500 internal server error on POST requests,Technical
+Dashboard charts are not loading on Chrome browser,Technical
+Database connection timeout error during peak hours,Technical
+Mobile app freezes on the loading screen after update,Technical
+Webhook notifications are delayed by several hours,Technical
+File upload fails with network error for large CSVs,Technical
+System latency is very high when filtering large tables,Technical
+SSL certificate error when accessing custom domain,Technical
+Search bar returns blank page instead of results,Technical
+Integration sync with Slack is broken since yesterday,Technical
+Bug in dark mode UI hides table column headers,Technical
+Forgot my password and reset link is expired,Account
+Locked out of my account after multiple login attempts,Account
+How to enable two factor authentication for my profile,Account
+Change primary email address linked to my user profile,Account
+Need to add a new team member with admin permissions,Account
+Deactivate old employee user account immediately,Account
+Cannot update profile picture or display name,Account
+Single sign on SSO login redirects to error page,Account
+Verification code SMS not arriving on registered phone,Account
+Transfer account ownership to another team manager,Account
+Role permissions not updating for workspace members,Account
+Request to permanently delete my personal user account,Account
